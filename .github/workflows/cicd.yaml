@@ -1,0 +1,11 @@
+name: First GitHubAaction-test
+on:  push
+
+jobs:
+  b17_first_job:
+    runs-on:  ubuntu-latest
+
+    steps:
+    - name: message
+      run: echo "welcome to b17"
+  
